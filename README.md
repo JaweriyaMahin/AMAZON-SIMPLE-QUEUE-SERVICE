@@ -1,10 +1,10 @@
 # AWS SQS SIMPLE QUEUE SERVICE
 
-## 📌 Overview
+##  Overview
 
 This project demonstrates hands-on practice with **Amazon Simple Queue Service (SQS)** using a Standard Queue.
 
-## ☁️ AWS Service
+##  AWS Service
 
 **Amazon Simple Queue Service (SQS)**
 
@@ -28,7 +28,7 @@ This project demonstrates hands-on practice with **Amazon Simple Queue Service (
 * Message deletion
 * Queue message-state verification
 
-## 🏁 Result
+## Result
 
 Successfully created and tested an **Amazon SQS Standard Queue** 
 
